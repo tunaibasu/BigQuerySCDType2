@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T19:20:00Z",
+  "_captured_run_id": "r_2cdd868b6cfc466a815c46fe510ce9a6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote FACTDATA (10 rows, 20 columns).",
+    "NOTE: Wrote DTagy (10 rows, 6 columns).",
+    "NOTE: Wrote DTgsegrd (10 rows, 1 columns).",
+    "NOTE: Wrote DTdate (1 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
