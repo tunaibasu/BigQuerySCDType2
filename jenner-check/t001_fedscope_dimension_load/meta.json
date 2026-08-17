@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fedscope_dimension_load",
+  "source_file": "Data/hr_data/ReadRawData_CreateTempDatasets_DataGov.sas",
+  "source_blob_sha": "e46e7ff0c596fcb316c1799dda6edc5171862770",
+  "source_commit": "f77501383cbf5b24f0add3dff9f9fd11ac5bcab2",
+  "notes": "Author's script reads 18 raw FedScope (OPM data.gov) HR extract files (1 FACTDATA fact table + 17 dimension-translation tables) via FILENAME/INFILE/INFORMAT/FORMAT/INPUT, driven off a %LET PATH1=C:\\TEMP\\ pointing at a local raw-data directory. The shipped run_jenner.sh runner only uploads script.sas+autoexec.sas (no input/ file upload path), so the bundle had to become fully self-contained: each DATA step keeps the author's exact INFORMAT/FORMAT/INPUT column layout, but the source switches from FILENAME+INFILE to INFILE DATALINES with the same dlm=','/dsd/missover options. Every dimension table's inline rows are copied verbatim from this repo's own Data/hr_data/DT*.txt files (up to 10 rows, fewer where the source table itself is smaller). FACTDATA_MAR2021.txt is not shipped in the repo (it's the raw DATA.gov extract the author expected the user to supply), so 10 rows were constructed to match the documented column layout (AGYSUB..LOS) using codes drawn from the sampled dimension tables. Appended 3 PROC steps (PRINT/FREQ/PRINT) at the end purely to surface visible output for the captured run; the original 18 DATA steps' column logic is untouched."
+}

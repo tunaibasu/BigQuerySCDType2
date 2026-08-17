@@ -1,0 +1,38 @@
+                                                  FACTDATA sample rows
+
+AGYSUB  LOC  AGELVL  EDLVL  GSEGRD  LOSLVL   OCC  PATCO  PP  PPGRD  SALLVL  STEMOCC  SUPERVIS  TOA  WORKSCH  WORKSTAT  DATECODE  EMPLOYMENT   SALARY   LOS
+AF02    01   C       04     05      A       0007  3      GS  GS-05  B       ****     8         10   F        1         202103    1           $42,053   1.2
+AF03    02   D       07     07      B       0018  1      GS  GS-07  C       ****     8         10   F        1         202103    1           $51,442   2.4
+AF06    04   E       09     09      C       0301  1      GS  GS-09  D       ****     4         10   F        1         202103    1           $61,218   4.6
+AF07    05   B       04     04      A       0006  3      GS  GS-04  A       ****     8         10   F        1         202103    1           $35,912   0.8
+AF09    06   F       11     11      D       0201  1      GS  GS-11  D       ****     8         10   F        1         202103    1           $71,309   6.1
+
+... 5 more observations (showing 5 of 10)
+
+                                               FACTDATA counts by AGELVL
+
+                                                   The FREQ Procedure
+
+AGELVL    Frequency    Percent
+-------------------------------
+B                 1     10.00
+C                 2     20.00
+D                 2     20.00
+E                 2     20.00
+F                 1     10.00
+G                 1     10.00
+H                 1     10.00
+                                       DTagy: Agency Dimension Translation Table
+
+AGYTYP                 AGYTYPT  AGY                            AGYT  AGYSUB                                                AGYSUBT
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF**    AF**-UNSPECIFIED
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF02    AF02-AIR FORCE INSPECTION AGENCY (FO)
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF03    AF03-AIR FORCE OPERATIONAL TEST AND EVALUATION CENTER
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF06    AF06-AIR FORCE AUDIT AGENCY
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF07    AF07-AIR FORCE OFFICE OF SPECIAL INVESTIGATIONS
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF09    AF09-AIR FORCE PERSONNEL CENTER
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF0B    AF0B-U.S. AIR FORCE ACADEMY
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF0D    AF0D-U.S. AIR FORCES
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF0J    AF0J-AIR EDUCATION AND TRAINING COMMAND
+1       Cabinet Level Agencies  AF   AF-DEPARTMENT OF THE AIR FORCE  AF0M    AF0M-HEADQUARTERS
+
